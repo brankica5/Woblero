@@ -43,15 +43,16 @@ simple, tactile, soothingly repetitive and completely safe.
 
 ## Screenshots
 
-| | | |
-|---|---|---|
-| ![Meadow](screenshots/meadow.png) | ![Garden](screenshots/garden.png) | ![Painting](screenshots/painted.png) |
-| *Wobli in his living meadow* | *Grow & feed fruit* | *Paint him any colour* |
+| | | | |
+|---|---|---|---|
+| ![Meadow](screenshots/meadow.png) | ![Garden](screenshots/garden.png) | ![Painting](screenshots/painted.png) | ![Dance party](screenshots/disco.png) |
+| *Wobli in his meadow* | *Grow & feed fruit* | *Paint him any colour* | *Dance party with balloons* |
 
 ## Built with
 
 **Flutter · Dart · Flame** (2D game engine) · a **custom GLSL shader** and **soft-body physics** for
-the tactile "squish" · **GitHub Actions** CI · **Python** tooling for sound.
+the tactile "squish" · Wobli's **voice & speech generated with ElevenLabs** (AI) · **Python** tooling
+for sound effects · **GitHub Actions** CI.
 
 Designed, prompted, QA-tested and shipped end-to-end using **AI-assisted development**.
 
